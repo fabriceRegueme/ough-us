@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les sons OUGH – cartes, exercice, quiz</title>
+<style>
+:root{--felt:#1d4a3a;--felt2:#143529;--ivory:#fbf8f0;--ink:#1b1b1b;--red:#b3261e;--gold:#d8b45a;--ok:#2e7d32;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 20%,var(--felt),var(--felt2));color:var(--ivory);font:16px/1.5 Georgia,"Times New Roman",serif}
+main{max-width:520px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:1.5rem;margin:0 0 4px;text-align:center}
+.sub{text-align:center;margin:0 0 16px;color:#cfe3d8;font-size:.95rem}
+nav{display:flex;gap:6px;justify-content:center;margin-bottom:18px}
+button{font:inherit;cursor:pointer}
+nav button{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:8px 14px;border-radius:20px}
+nav button[aria-selected=true]{background:var(--gold);color:var(--felt2);font-weight:bold}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.filters{display:flex;gap:6px;justify-content:center;margin-bottom:14px;flex-wrap:wrap}
+.filters button,.ctl button,.btn{background:#ffffff1a;border:1px solid #ffffff55;color:var(--ivory);padding:7px 12px;border-radius:8px}
+.filters button[aria-pressed=true]{background:var(--ivory);color:var(--felt2)}
+.scene{perspective:1000px;width:100%;max-width:320px;height:440px;margin:0 auto}
+.card{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d;cursor:pointer;border:0;background:none;padding:0;display:block}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;background:var(--ivory);color:var(--ink);box-shadow:0 6px 18px #0006;border:1px solid #d9d2bd;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 22px;text-align:center}
+.back{transform:rotateY(180deg)}
+.corner{position:absolute;font-size:1.3rem;line-height:1;font-weight:bold;text-align:center}
+.corner.tl{top:12px;left:14px}.corner.br{bottom:12px;right:14px;transform:rotate(180deg)}
+.corner small{display:block;font-size:.6rem;font-weight:normal}
+.red{color:var(--red)}
+.word{font-size:2.6rem;font-weight:bold;margin:0}
+.ipa{color:#555;margin:2px 0 0}
+.simp{margin:16px 0 4px;font-size:1.5rem;color:var(--red);font-weight:bold}
+.hint{font-size:.8rem;color:#777;margin-top:14px}
+.fr{font-size:1.8rem;font-weight:bold;margin:0 0 6px}
+.kind{font-size:.85rem;color:#666;margin:0 0 14px}
+.forms{background:#f0ead8;border-radius:8px;padding:6px 12px;margin:0 0 12px}
+.ex{font-style:italic;margin:0}.exp{color:var(--red);font-weight:bold;font-size:.95rem;margin:4px 0 0}.exfr{font-size:.9rem;color:#555;margin:2px 0 0}
+.ctl{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:18px}
+.count{min-width:64px;text-align:center}
+.panel{background:var(--ivory);color:var(--ink);border-radius:16px;padding:20px;box-shadow:0 6px 18px #0006}
+.q{font-weight:bold;margin:0 0 12px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;background:#fff;border:2px solid #cfc7ae;border-radius:10px;padding:10px 12px;color:var(--ink)}
+.opt.good{border-color:var(--ok);background:#e6f4e7}.opt.bad{border-color:var(--red);background:#fbe7e5}
+.fb{margin:12px 0 0;min-height:1.5em}
+.btn.dark{background:var(--felt2);border-color:var(--felt2);color:var(--ivory);margin-top:12px}
+input[type=text]{font:inherit;padding:8px 10px;border:2px solid #cfc7ae;border-radius:8px;width:150px;margin:0 6px}
+.item{margin:0 0 14px}
+.score{font-size:2rem;font-weight:bold;text-align:center;margin:6px 0}
+.prog{height:6px;background:#0002;border-radius:3px;margin-bottom:14px}.prog i{display:block;height:100%;background:var(--gold);border-radius:3px}
+nav,.ctl{flex-wrap:wrap}
+.word{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.lbl{margin:16px 0 0;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#8a96ab}
+.simp{margin:2px 0 4px}
+.spk{display:inline-flex;align-items:center;background:#d62828;color:#fff;border:0;border-radius:10px;padding:6px 10px;box-shadow:0 3px 0 #a31d1d;font-size:1rem;vertical-align:middle}
+.spk b{display:inline-flex;gap:2px;margin-left:6px}
+.spk i{width:4px;height:4px;border-radius:50%;background:#fff;opacity:.6}
+.spk.on i{animation:bl .9s infinite}.spk.on i:nth-child(2){animation-delay:.15s}.spk.on i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:1;transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.spk.on i{animation:none;opacity:1}}.ctl button[aria-pressed=true]{background:var(--ivory);color:var(--felt2)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Les sons OUGH</h1>
+<p class="sub">Prononciation simplifiée pour francophones</p>
+<nav role="tablist">
+<button role="tab" id="t0" aria-selected="true">Cartes</button>
+<button role="tab" id="t1" aria-selected="false">Exercice</button>
+<button role="tab" id="t2" aria-selected="false">Quiz</button>
+<button role="tab" id="t3" aria-selected="false">Mémoire</button>
+</nav>
+<section id="v0">
+<div class="filters" id="filters"></div>
+<div class="scene"><div class="card" id="card" role="button" tabindex="0" aria-label="Retourner la carte"></div></div>
+<div class="ctl"><button id="prev" aria-label="Carte précédente">‹ Préc.</button><span class="count" id="count"></span><button id="next" aria-label="Carte suivante">Suiv. ›</button><button id="shuf">Mélanger</button></div>
+<div class="ctl"><button id="hear">🔊 Mot</button><button id="hears">🔊 Phrase</button><button id="acc">Accent US</button><button id="slow" aria-pressed="false">Lent</button></div>
+</section>
+<section id="v1" hidden></section>
+<section id="v2" hidden></section>
+<section id="v3" hidden></section>
+</main>
+<script>
+// mot, API, prononciation simplifiée, traduction, type, formes, exemple, trad. exemple, couleur
+var D=[
+["tough","/tʌf/","teuf","dur, coriace","adjectif","","It was a tough day.","Ce fut une journée dure.","♥"],
+["rough","/rʌf/","reuf","rugueux, brutal","adjectif","","The sea is rough.","La mer est agitée.","♥"],
+["enough","/ɪˈnʌf/","i-NEUF","assez, suffisant","adverbe","","I have enough time.","J’ai assez de temps.","♥"],
+["cough","/kɔːf/","côf","tousser (verbe) ; toux (nom)","verbe","cough – coughed – coughed","I cough every morning.","Je tousse tous les matins.","♣"],
+["through","/θruː/","throu","à travers, par","préposition","","We walked through the park.","Nous avons traversé le parc.","♦"],
+["though","/ðoʊ/","dho","bien que, pourtant","conjonction","","Though it rained, we left.","Bien qu’il pleuve, nous sommes partis.","♦"],
+["dough","/doʊ/","do","pâte (à pain)","nom","","The dough must rest.","La pâte doit reposer.","♦"],
+["think","/θɪŋk/","think","penser","verbe","think – thought – thought","I think so.","Je le pense.","♠"],
+["thought","/θɔːt/","thôt","pensé (passé de think) ; pensée","verbe","think – thought – thought","I thought about you.","J’ai pensé à toi.","♠"],
+["buy","/baɪ/","baï","acheter","verbe","buy – bought – bought","I buy bread daily.","J’achète du pain chaque jour.","♠"],
+["bought","/bɔːt/","bôt","acheté (passé de buy)","verbe","buy – bought – bought","She bought a car.","Elle a acheté une voiture.","♠"],
+["bring","/brɪŋ/","bring","apporter, amener","verbe","bring – brought – brought","Bring your book.","Apporte ton livre.","♠"],
+["brought","/brɔːt/","brôt","apporté (passé de bring)","verbe","bring – brought – brought","He brought flowers.","Il a apporté des fleurs.","♠"],
+["fight","/faɪt/","faït","se battre, lutter","verbe","fight – fought – fought","They fight for peace.","Ils luttent pour la paix.","♠"],
+["fought","/fɔːt/","fôt","battu (passé de fight)","verbe","fight – fought – fought","We fought hard.","Nous nous sommes battus durement.","♠"],
+["seek","/siːk/","sîk","chercher, rechercher","verbe","seek – sought – sought","They seek answers.","Ils cherchent des réponses.","♠"],
+["sought","/sɔːt/","sôt","cherché (passé de seek)","verbe","seek – sought – sought","He sought advice.","Il a demandé conseil.","♠"],
+["ought to","/ɔːt tuː/","ÔT-tou","devoir (conseil)","verbe modal","","You ought to rest.","Tu devrais te reposer.","♠"],
+["plough","/plaʊ/","plao","labourer ; charrue","verbe","plough – ploughed – ploughed","He ploughs the field.","Il laboure le champ.","♣"],
+["drought","/draʊt/","draot","sécheresse","nom","","The drought lasted a year.","La sécheresse a duré un an.","♣"],
+["thorough","/ˈθɜːroʊ/","THEU-ro","minutieux, approfondi","adjectif","","A thorough check.","Un contrôle minutieux.","♣"],
+["teach","/tiːtʃ/","tîtch","enseigner","verbe irrégulier","teach – taught – taught<br>« tîtch – tôt – tôt »","She teaches English.","Elle enseigne l’anglais.","♠"],
+["catch","/kætʃ/","catch","attraper","verbe irrégulier","catch – caught – caught<br>« catch – côt – côt »","I caught the bus.","J’ai attrapé le bus.","♠"],
+["go","/ɡoʊ/","go","aller","verbe irrégulier","go – went – gone<br>« go – ouènt – gonn »","I go to school.","Je vais à l’école.","♣"],
+["see","/siː/","sî","voir","verbe irrégulier","see – saw – seen<br>« sî – sô – sîn »","I see a bird.","Je vois un oiseau.","♣"],
+["take","/teɪk/","tèïk","prendre","verbe irrégulier","take – took – taken<br>« tèïk – touk – tèïkeun »","Take a seat.","Prenez place.","♣"],
+["give","/ɡɪv/","guiv","donner","verbe irrégulier","give – gave – given<br>« guiv – guèïv – guiveun »","Give me a hand.","Donne-moi un coup de main.","♣"],
+["know","/noʊ/","nô","savoir, connaître","verbe irrégulier","know – knew – known<br>« nô – niou – nône »","I know him.","Je le connais.","♣"],
+["write","/raɪt/","raït","écrire","verbe irrégulier","write – wrote – written<br>« raït – rô-ut – ritteun »","Write your name.","Écris ton nom.","♣"],
+["speak","/spiːk/","spîk","parler","verbe irrégulier","speak – spoke – spoken<br>« spîk – spôk – spôkeun »","Do you speak English?","Parlez-vous anglais ?","♣"],
+["eat","/iːt/","ît","manger","verbe irrégulier","eat – ate – eaten<br>« ît – èït – îteun »","We eat at noon.","Nous mangeons à midi.","♣"],
+["drink","/drɪŋk/","drink","boire","verbe irrégulier","drink – drank – drunk<br>« drink – dranc – dreunk »","Drink some water.","Bois de l’eau.","♣"]
+];
+var $=function(i){return document.getElementById(i)};
+var SP={"tough":"it ouoz eu teuf dèï","rough":"dheu sî iz reuf","enough":"aï hav i-NEUF taïm","cough":"aï côf È-vri MÔR-ning","through":"oui ouôkt throu dheu parc","though":"dho it rèïnd, oui lèft","dough":"dheu do meust rèst","think":"aï think so","thought":"aï thôt a-BAOT iou","buy":"aï baï brèd DÈÏ-li","bought":"chî bôt eu car","bring":"bring iôr bouk","brought":"hî brôt FLAO-eurz","fight":"dhèï faït fôr pîs","fought":"oui fôt hard","seek":"dhèï sîk AN-seurz","sought":"hî sôt ad-VAÏS","ought to":"iou ôt tou rèst","plough":"hî plaoz dheu fîld","drought":"dheu draot LAS-ted eu ïr","thorough":"eu THEU-ro tchèk","teach":"chî TÎ-tchiz IN-glich","catch":"aï côt dheu beus","go":"aï go tou skoul","see":"aï sî eu beurd","take":"tèïk eu sît","give":"guiv mî eu hand","know":"aï nô him","write":"raït iôr nèïm","speak":"dou iou spîk IN-glich","eat":"oui ît at noun","drink":"drink seum OUÔ-reur"};
+var cur=0,list=D.slice(),filt="all";
+function esc(s){return s}
+function showCard(){
+ var c=list[cur],red=(c[8]=="♥"||c[8]=="♦")?"red":"";
+ var k='<span class="corner '+red+'">'+c[8]+'<small>'+(cur+1)+'</small></span>';
+ var k2=k.replace('class="corner','class="corner br');
+ var k1=k.replace('class="corner','class="corner tl');
+ $("card").classList.remove("flip");
+ $("card").innerHTML='<div class="face front">'+k1+k2+'<p class="word"><span>'+c[0]+'</span>'+spk(0)+'</p><p class="lbl">Se prononce</p><p class="simp">'+c[2]+'</p><p class="hint">Touchez pour la traduction</p></div>'+
+ '<div class="face back">'+k1+k2+'<p class="fr">'+c[3]+'</p><p class="kind">'+c[4]+'</p>'+(c[5]?'<p class="forms">'+c[5]+'</p>':'')+'<p class="ex">'+c[6]+' '+spk(6)+'</p><p class="exp">'+(SP[c[0]]||"")+'</p><p class="exfr">'+c[7]+'</p></div>';
+ $("count").textContent=(cur+1)+" / "+list.length;
+ [].forEach.call($("card").querySelectorAll(".spk"),function(b){b.onclick=function(e){e.stopPropagation();say(list[cur][+b.dataset.k],b)}});
+}
+function setFilter(f){
+ filt=f;list=D.filter(function(c){return f=="all"||(f=="verbe"&&c[4].indexOf("verbe")==0)||(f=="irr"&&c[4]=="verbe irrégulier")||(f=="autres"&&c[4].indexOf("verbe")!=0)});cur=0;
+ [].forEach.call($("filters").children,function(b){b.setAttribute("aria-pressed",b.dataset.f==f)});showCard();
+}
+[["all","Toutes"],["verbe","Verbes"],["irr","Irréguliers"],["autres","Autres mots"]].forEach(function(f){
+ var b=document.createElement("button");b.textContent=f[1];b.dataset.f=f[0];b.onclick=function(){setFilter(f[0])};$("filters").appendChild(b)});
+$("card").onclick=function(){this.classList.toggle("flip")};
+$("card").onkeydown=function(e){if(e.target==this&&(e.key=="Enter"||e.key==" ")){e.preventDefault();this.classList.toggle("flip")}};
+function spk(k){return '<button class="spk" data-k="'+k+'" aria-label="Écouter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg><b><i></i><i></i><i></i></b></button>'}
+$("next").onclick=function(){cur=(cur+1)%list.length;showCard()};
+$("prev").onclick=function(){cur=(cur-1+list.length)%list.length;showCard()};
+$("shuf").onclick=function(){list.sort(function(){return Math.random()-.5});cur=0;showCard()};
+document.addEventListener("keydown",function(e){if($("v0").hidden)return;
+ if(e.key=="ArrowRight")$("next").click();if(e.key=="ArrowLeft")$("prev").click();if(e.key==" "&&document.activeElement==document.body){e.preventDefault();$("card").click()}});
+setFilter("all");
+
+// Onglets
+function tab(n){[0,1,2,3].forEach(function(i){$("v"+i).hidden=i!=n;$("t"+i).setAttribute("aria-selected",i==n)});if(n==1)exo();if(n==2)quiz();if(n==3)mem()}
+[0,1,2,3].forEach(function(i){$("t"+i).onclick=function(){tab(i)}});
+
+// Exercice : conjuguer au passé
+var E=[
+["Yesterday I ___ a new book. (acheter)","bought","/bɔːt/ « bôt »"],
+["She ___ her sister to the party. (apporter)","brought","/brɔːt/ « brôt »"],
+["He ___ about his future. (penser)","thought","/θɔːt/ « THôt »"],
+["They ___ for hours. (se battre)","fought","/fɔːt/ « fôt »"],
+["Last week, I ___ help from a friend. (chercher)","sought","/sɔːt/ « sôt »"],
+["I have a bad ___ . (la toux)","cough","/kɔːf/ « côf »"]
+];
+function exo(){
+ var h='<div class="panel"><p class="q">Complétez avec le bon mot anglais, puis vérifiez.</p>';
+ E.forEach(function(x,i){var p=x[0].split("___");
+  h+='<div class="item"><label>'+p[0]+'<input type="text" id="e'+i+'" autocomplete="off" autocapitalize="off" spellcheck="false">'+p[1]+'</label><div id="r'+i+'"></div></div>'});
+ h+='<button class="btn dark" id="chk">Vérifier</button><p class="fb" id="efb" aria-live="polite"></p></div>';
+ $("v1").innerHTML=h;
+ $("chk").onclick=function(){var n=0;
+  E.forEach(function(x,i){var v=$("e"+i).value.trim().toLowerCase(),ok=v==x[1];if(ok)n++;
+   $("r"+i).innerHTML=ok?'<span style="color:#2e7d32">✓ Correct</span> – '+x[2]:'<span style="color:#b3261e">✗ Réponse : <b>'+x[1]+'</b></span> – '+x[2];$("r"+i).innerHTML+=' <button class="btn" onclick="say(\''+x[1]+'\')" aria-label="Écouter">🔊</button>'});
+  $("efb").textContent="Score : "+n+" / "+E.length+(n==E.length?" – Parfait !":" – Réessayez les erreurs.")}
+}
+
+// Audio (synthèse vocale du navigateur)
+var acc="en-US",slow=false;
+function say(t,b){if(!window.speechSynthesis){alert("Audio non disponible sur ce navigateur.");return}
+ speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang=acc;u.rate=slow?.55:.9;if(b){b.classList.add("on");u.onend=u.onerror=function(){b.classList.remove("on")}}
+ var v=speechSynthesis.getVoices().filter(function(x){return x.lang.replace("_","-")==acc})[0];if(v)u.voice=v;speechSynthesis.speak(u)}
+$("hear").onclick=function(){say(list[cur][0])};
+$("hears").onclick=function(){say(list[cur][6])};
+$("acc").onclick=function(){acc=acc=="en-GB"?"en-US":"en-GB";this.textContent="Accent "+(acc=="en-GB"?"UK":"US")};
+$("slow").onclick=function(){slow=!slow;this.setAttribute("aria-pressed",slow)};
+
+// Mémoire : écrire la prononciation
+var mi=0,ms=0,ml=[],md=false;
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z]/g,"")}
+function mem(){ml=D.slice().sort(function(){return Math.random()-.5}).slice(0,10);mi=0;ms=0;mshow()}
+function mshow(){
+ if(mi>=ml.length){$("v3").innerHTML='<div class="panel"><p class="q">Résultat</p><p class="score">'+ms+' / '+ml.length+'</p><button class="btn dark" id="mr">Rejouer</button></div>';$("mr").onclick=mem;return}
+ var c=ml[mi];md=false;
+ $("v3").innerHTML='<div class="panel"><div class="prog"><i style="width:'+(mi/ml.length*100)+'%"></i></div><p class="q">'+(mi+1)+'/'+ml.length+' – Écrivez la prononciation de <span style="font-size:1.6rem">'+c[0]+'</span> <span style="font-weight:normal">('+c[3].split(";")[0]+')</span></p><p style="margin:0 0 10px;font-size:.9rem">Écrivez-la comme en français, par exemple « teuf ».</p><input type="text" id="mi" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Prononciation"> <button class="btn dark" id="mv">Vérifier</button> <button class="btn" id="mh" aria-label="Écouter">🔊</button><p class="fb" id="mfb" aria-live="polite"></p><button class="btn" id="mj" hidden>Compter juste quand même</button> <button class="btn dark" id="mn" hidden>Suivante</button></div>';
+ $("mh").onclick=function(){say(c[0])};
+ $("mi").onkeydown=function(e){if(e.key=="Enter")$("mv").click()};
+ $("mv").onclick=function(){if(md)return;md=true;var ok=norm($("mi").value)==norm(c[2]);if(ok)ms++;
+  $("mfb").textContent=ok?"Correct : "+c[2]:"Réponse attendue : "+c[2];
+  if(!ok){$("mj").hidden=false;$("mj").onclick=function(){ms++;this.hidden=true}}
+  $("mn").hidden=false;$("mn").onclick=function(){mi++;mshow()};say(c[0])};
+}
+
+// Quiz
+var Q=[
+["Comment se prononce « tough » ?",["« touf »","« teuf »","« tof »","« tou »"],1,"Le GH se prononce F : /tʌf/."],
+["Comment se prononce « through » ?",["« THrou »","« THrof »","« THraot »","« THrô »"],0,"Le GH est muet : /θruː/."],
+["Quel mot rime avec « bought » ?",["tough","though","thought","cough"],2,"bought, thought, brought, fought : tous /ɔːt/."],
+["Que veut dire « though » ?",["à travers","pensée","dur","bien que"],3,"Though = bien que. Through = à travers."],
+["Quel est le passé de « bring » ?",["brang","brought","brung","broughed"],1,"bring – brought – brought."],
+["Comment se prononce « drought » ?",["« drof »","« drô »","« draot »","« drout »"],2,"/draʊt/ : le son « aou » puis un T."],
+["Quel mot contient le son « f » ?",["enough","through","though","thought"],0,"enough, tough, rough : /ʌf/."],
+["« plough » rime avec…",["go","cow","off","two"],1,"plough /plaʊ/ rime avec cow."],
+["Quel est le passé de « fight » ?",["fighted","faught","fought","fit"],2,"fight – fought – fought."],
+["« cough » signifie…",["tousser / toux","éternuer","cracher","respirer"],0,"cough /kɔːf/ : tousser ou toux."]
+];
+var qi=0,sc=0,done=false;
+function quiz(){qi=0;sc=0;qshow()}
+function qshow(){
+ if(qi>=Q.length){var m=sc>=9?"Excellent !":sc>=6?"Bien joué.":"Continuez à réviser les cartes.";
+  $("v2").innerHTML='<div class="panel"><p class="q">Résultat</p><p class="score">'+sc+' / '+Q.length+'</p><p style="text-align:center">'+m+'</p><button class="btn dark" id="rs">Rejouer</button></div>';
+  $("rs").onclick=quiz;return}
+ var q=Q[qi];done=false;
+ var h='<div class="panel"><div class="prog"><i style="width:'+(qi/Q.length*100)+'%"></i></div><p class="q">'+(qi+1)+'/'+Q.length+' – '+q[0]+'</p><div class="opts">';
+ q[1].forEach(function(o,i){h+='<button class="opt" data-i="'+i+'">'+o+'</button>'});
+ h+='</div><p class="fb" id="qfb" aria-live="polite"></p><button class="btn dark" id="qn" hidden>Suivante</button></div>';
+ $("v2").innerHTML=h;
+ [].forEach.call(document.querySelectorAll(".opt"),function(b){b.onclick=function(){
+  if(done)return;done=true;var i=+b.dataset.i,ok=i==q[2];if(ok)sc++;
+  b.classList.add(ok?"good":"bad");
+  if(!ok)document.querySelectorAll(".opt")[q[2]].classList.add("good");
+  $("qfb").textContent=(ok?"Correct. ":"Pas tout à fait. ")+q[3];
+  $("qn").hidden=false;$("qn").textContent=qi==Q.length-1?"Voir le score":"Suivante";
+  $("qn").onclick=function(){qi++;qshow()}}});
+}
+</script>
+</body>
+</html>
